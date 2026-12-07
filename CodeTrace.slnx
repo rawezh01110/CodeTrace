@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/packages/">
+    <Project Path="packages/CoreTrace.Agent/CoreTrace.Agent.csproj" />
+    <Project Path="packages/CoreTrace.Sample/CoreTrace.Sample.csproj" />
+  </Folder>
+</Solution>
